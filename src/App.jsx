@@ -1,6 +1,7 @@
 import React,{ useState } from 'react'
 
 import './App.css'
+import Counter from './counter'
 
 // function app(){
 //   return <React.Fragment>
@@ -98,23 +99,26 @@ import './App.css'
 ///==========================================================
                 //26/02/26
 function App(){
- let [count,setcount]=useState(0)
+//  let [count,setcount]=useState(0)
 
- let obj ={                            //css
-  backgroundColor:"red",
-  color :"white"
- }
- function checkData(){
-    console.log("clicking")
-    setcount()
- }
+//  let obj ={                            //css
+//   backgroundColor:"red",
+//   color :"white"
+//  }
+//  function checkData(){
+//     console.log("clicking")
+//     setcount()
+//  }
  return(
-  <>
-  <h1 style={{backgroundColor:"red" , color:"white"}}>sakib</h1>         
-  <h1>Counter{count}</h1>
-  <button onClick={checkData}>Click me</button>
-  </>
+    <Counter/>
+//   <>
+//   <h1 style={{backgroundColor:"red" , color:"white"}}>sakib</h1>         
+//   <h1>Counter{count}</h1>
+//   <button onClick={checkData}>Click me</button>
+//   </>
  )
 }
 
 export default App 
+
+
